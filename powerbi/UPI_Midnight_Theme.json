@@ -1,0 +1,149 @@
+{
+ "name": "UPI Midnight",
+ "dataColors": [
+  "#22D3EE",
+  "#FB7185",
+  "#FBBF24",
+  "#A78BFA",
+  "#34D399",
+  "#60A5FA",
+  "#F472B6",
+  "#94A3B8"
+ ],
+ "background": "#0F1830",
+ "foreground": "#E8EEFC",
+ "tableAccent": "#22D3EE",
+ "good": "#34D399",
+ "neutral": "#FBBF24",
+ "bad": "#FB7185",
+ "textClasses": {
+  "label": {
+   "fontFace": "Segoe UI",
+   "color": "#E8EEFC"
+  },
+  "title": {
+   "fontFace": "Segoe UI Semibold",
+   "color": "#E8EEFC"
+  },
+  "callout": {
+   "fontSize": 30,
+   "fontFace": "Segoe UI Semibold",
+   "color": "#E8EEFC"
+  }
+ },
+ "visualStyles": {
+  "*": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#0F1830"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "border": [
+     {
+      "show": true,
+      "color": {
+       "solid": {
+        "color": "#25365F"
+       }
+      },
+      "radius": 14
+     }
+    ],
+    "title": [
+     {
+      "fontColor": {
+       "solid": {
+        "color": "#E8EEFC"
+       }
+      },
+      "fontSize": 12,
+      "bold": true
+     }
+    ],
+    "categoryAxis": [
+     {
+      "labelColor": {
+       "solid": {
+        "color": "#8D9BBD"
+       }
+      }
+     }
+    ],
+    "valueAxis": [
+     {
+      "labelColor": {
+       "solid": {
+        "color": "#8D9BBD"
+       }
+      },
+      "gridlineColor": {
+       "solid": {
+        "color": "#1B2A4D"
+       }
+      }
+     }
+    ],
+    "legend": [
+     {
+      "labelColor": {
+       "solid": {
+        "color": "#E8EEFC"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "page": {
+   "*": {
+    "background": [
+     {
+      "color": {
+       "solid": {
+        "color": "#070B16"
+       }
+      },
+      "transparency": 0
+     }
+    ],
+    "outspace": [
+     {
+      "color": {
+       "solid": {
+        "color": "#070B16"
+       }
+      }
+     }
+    ]
+   }
+  },
+  "slicer": {
+   "*": {
+    "items": [
+     {
+      "fontColor": {
+       "solid": {
+        "color": "#E8EEFC"
+       }
+      }
+     }
+    ],
+    "header": [
+     {
+      "fontColor": {
+       "solid": {
+        "color": "#8D9BBD"
+       }
+      }
+     }
+    ]
+   }
+  }
+ }
+}
