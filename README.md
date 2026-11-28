@@ -74,4 +74,4 @@ Analysis choices (thresholds, windows, minimum months) are in [`reports/analysis
 
 ## Author
 
-Ravi Kumar Naik, Bengaluru. Data Analyst portfolio project.
+Sai Divyashree.B, Bengaluru. Data Analyst portfolio project.
